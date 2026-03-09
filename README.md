@@ -44,5 +44,10 @@ This system is designed for real-world applications, supporting **real users, re
 
 ```bash
 git clone https://github.com/djdharani27/backend_api.git
-cd subscription-tracker-api
+
+create .env file
+MONGODB_URI=''
+ARCJET_SECRET=''
+
+npm install
 npm run dev
